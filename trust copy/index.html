@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trust &amp; Safety — Runam</title>
+<meta name="description" content="Escrow-held money, real verified identities, an auditable nine-state contract, human dispute resolution, and a marketplace that remembers. None of it is theatre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&amp;family=Barlow:wght@500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/theme.css">
+<script src="https://cdn.moda.app/runtime-libs/tailwind-browser-4.1.13-index.global.min.js"></script><style data-moda-export-fonts="true">@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--extralight.ttf") format("truetype"); font-style: normal; font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--light.ttf") format("truetype"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--medium.ttf") format("truetype"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--semibold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Manrope'; src: url("../../fonts/manrope-wght--extrabold.ttf") format("truetype"); font-style: normal; font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-thin.ttf") format("truetype"); font-style: normal; font-weight: 100; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-thinitalic.ttf") format("truetype"); font-style: italic; font-weight: 100; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-extralight.ttf") format("truetype"); font-style: normal; font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-extralightitalic.ttf") format("truetype"); font-style: italic; font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-light.ttf") format("truetype"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-lightitalic.ttf") format("truetype"); font-style: italic; font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-italic.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-medium.ttf") format("truetype"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-mediumitalic.ttf") format("truetype"); font-style: italic; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-semibold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-semibolditalic.ttf") format("truetype"); font-style: italic; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-bolditalic.ttf") format("truetype"); font-style: italic; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-extrabold.ttf") format("truetype"); font-style: normal; font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-extrabolditalic.ttf") format("truetype"); font-style: italic; font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-black.ttf") format("truetype"); font-style: normal; font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Barlow Condensed'; src: url("../../fonts/barlowcondensed-blackitalic.ttf") format("truetype"); font-style: italic; font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-thin.ttf") format("truetype"); font-style: normal; font-weight: 100; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-thinitalic.ttf") format("truetype"); font-style: italic; font-weight: 100; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-extralight.ttf") format("truetype"); font-style: normal; font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-extralightitalic.ttf") format("truetype"); font-style: italic; font-weight: 200; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-light.ttf") format("truetype"); font-style: normal; font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-lightitalic.ttf") format("truetype"); font-style: italic; font-weight: 300; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-regular.ttf") format("truetype"); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-italic.ttf") format("truetype"); font-style: italic; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-medium.ttf") format("truetype"); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-mediumitalic.ttf") format("truetype"); font-style: italic; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-semibold.ttf") format("truetype"); font-style: normal; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-semibolditalic.ttf") format("truetype"); font-style: italic; font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-bold.ttf") format("truetype"); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-bolditalic.ttf") format("truetype"); font-style: italic; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-extrabold.ttf") format("truetype"); font-style: normal; font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-extrabolditalic.ttf") format("truetype"); font-style: italic; font-weight: 800; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-black.ttf") format("truetype"); font-style: normal; font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Barlow'; src: url("../../fonts/barlow-blackitalic.ttf") format("truetype"); font-style: italic; font-weight: 900; font-display: swap; }</style></head>
+<body class="antialiased">
+
+<!-- NAV -->
+<header class="sticky top-0 z-50 border-b border-[var(--border-subtle)] bg-[var(--bg-primary)]/85 backdrop-blur-md">
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4 sm:px-8">
+    <a href="/" class="flex items-center gap-2.5">
+      <span class="grid h-9 w-9 place-items-center rounded-xl bg-[var(--green-deep)] font-display text-xl font-bold text-[var(--accent-secondary)]">R</span>
+      <span class="font-display text-2xl font-bold tracking-tight text-[var(--text-primary)]">Runam</span>
+    </a>
+    <div class="hidden items-center gap-8 text-sm font-medium text-[var(--text-secondary)] md:flex">
+      <a href="/clients" class="link-underline hover:text-[var(--text-primary)]">For clients</a>
+      <a href="/runners" class="link-underline hover:text-[var(--text-primary)]">For runners</a>
+      <a href="/trust" class="link-underline text-[var(--text-primary)]">Trust</a>
+      <a href="/pricing" class="link-underline hover:text-[var(--text-primary)]">Pricing</a>
+    </div>
+    <a href="/#waitlist" class="rounded-full bg-[var(--green-deep)] px-5 py-2.5 text-sm font-semibold text-[var(--text-inverted)] transition hover:bg-[var(--border-focus)]">
+      Join waitlist
+    </a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="relative overflow-hidden">
+  <div class="pointer-events-none absolute -right-24 -top-24 h-96 w-96 rounded-full bg-[var(--accent-primary)] opacity-10 blur-3xl"></div>
+  <div class="mx-auto max-w-6xl px-5 pb-16 pt-16 sm:px-8 sm:pt-24 lg:pb-24">
+    <div class="grid items-center gap-14 lg:grid-cols-[1.05fr_.95fr]">
+      <div>
+        <span class="block text-xs font-semibold uppercase tracking-widest text-[var(--accent-primary)]">The safety model</span>
+        <h1 class="mt-3 font-display text-6xl font-bold leading-[0.95] tracking-tight text-[var(--text-primary)] sm:text-7xl">
+          Built into every gig,<br><span class="text-[var(--border-focus)]">not bolted on after.</span>
+        </h1>
+        <p class="mt-6 max-w-xl text-lg leading-relaxed text-[var(--text-secondary)]">
+          Trust here isn't a promise on a page — it's a set of mechanisms in the product. Money is held, identities are real, the state machine is the contract, disputes get a person, and the marketplace remembers. Five guarantees, in order.
+        </p>
+        <div class="mt-9 flex flex-wrap gap-4">
+          <a href="#pillars" class="rounded-full bg-[var(--green-deep)] px-7 py-3.5 text-base font-semibold text-[var(--text-inverted)] shadow-sm transition hover:bg-[var(--border-focus)]">See the guarantees</a>
+          <a href="mailto:disputes@runam.app" class="rounded-full border border-[var(--border-primary)] px-7 py-3.5 text-base font-semibold text-[var(--text-secondary)] transition hover:border-[var(--border-focus)] hover:text-[var(--text-primary)]">Report something</a>
+        </div>
+      </div>
+
+      <!-- Hero visual: guarantees at a glance -->
+      <div class="relative">
+        <div class="grain-card rounded-3xl border border-[var(--border-subtle)] bg-white p-6 sm:p-7">
+          <span class="text-xs font-semibold uppercase tracking-widest text-[var(--text-muted)]">Guarantees at a glance</span>
+          <div class="mt-5 space-y-3">
+            <div class="flex items-center gap-4 rounded-2xl bg-[var(--bg-primary)] p-4">
+              <span class="text-xl">🔒</span>
+              <p class="text-sm font-semibold text-[var(--text-primary)]">Escrow holds money</p>
+              <span class="ml-auto rounded-full bg-[var(--bg-tertiary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Always</span>
+            </div>
+            <div class="flex items-center gap-4 rounded-2xl bg-[var(--bg-primary)] p-4">
+              <span class="text-xl">🪪</span>
+              <p class="text-sm font-semibold text-[var(--text-primary)]">Dojah-verified identity</p>
+              <span class="ml-auto rounded-full bg-[var(--bg-tertiary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Every account</span>
+            </div>
+            <div class="flex items-center gap-4 rounded-2xl bg-[var(--bg-primary)] p-4">
+              <span class="text-xl">⚖️</span>
+              <p class="text-sm font-semibold text-[var(--text-primary)]">Human dispute referee</p>
+              <span class="ml-auto rounded-full bg-[var(--bg-tertiary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">No bots</span>
+            </div>
+            <div class="flex items-center gap-4 rounded-2xl bg-[var(--bg-primary)] p-4">
+              <span class="text-xl">↔️</span>
+              <p class="text-sm font-semibold text-[var(--text-primary)]">Bidirectional reviews</p>
+              <span class="ml-auto rounded-full bg-[var(--bg-tertiary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Public</span>
+            </div>
+          </div>
+          <div class="mt-5 border-t border-[var(--border-subtle)] pt-4 text-xs text-[var(--text-muted)]">Nine auditable states · Every event on the record</div>
+        </div>
+        <div class="grain-card absolute -bottom-6 -right-4 hidden rounded-2xl border border-[var(--border-subtle)] bg-[var(--green-deep)] px-5 py-4 sm:block">
+          <p class="font-display text-3xl font-bold text-[var(--accent-secondary)]">0</p>
+          <p class="text-xs font-medium text-[var(--text-inverted)]">anonymous accounts</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIVE PILLARS -->
+<section id="pillars" class="border-t border-[var(--border-subtle)] bg-[var(--bg-secondary)]">
+  <div class="mx-auto max-w-6xl px-5 py-20 sm:px-8 lg:py-28">
+    <div class="max-w-2xl">
+      <span class="text-xs font-semibold uppercase tracking-widest text-[var(--accent-primary)]">Five guarantees</span>
+      <h2 class="mt-3 font-display text-5xl font-bold leading-tight tracking-tight text-[var(--text-primary)] sm:text-6xl">Each one is a mechanism, not a motto.</h2>
+    </div>
+    <div class="mt-14 space-y-6">
+      <article class="grain-card grid gap-6 rounded-3xl border border-[var(--border-subtle)] bg-white p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+        <span class="step-num text-4xl font-bold text-[var(--accent-secondary)]">I</span>
+        <div>
+          <h3 class="font-head text-2xl font-bold text-[var(--text-primary)]">Money is held.</h3>
+          <p class="mt-3 leading-relaxed text-[var(--text-secondary)]">Every gig is funded before a runner can see it. The platform — not the client, not the runner — holds the payment from the moment of posting to the moment of release. There is no scenario in which a runner finishes a job and finds the wallet was empty all along.</p>
+        </div>
+      </article>
+      <article class="grain-card grid gap-6 rounded-3xl border border-[var(--border-subtle)] bg-white p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+        <span class="step-num text-4xl font-bold text-[var(--accent-secondary)]">II</span>
+        <div>
+          <h3 class="font-head text-2xl font-bold text-[var(--text-primary)]">Identity is real.</h3>
+          <p class="mt-3 leading-relaxed text-[var(--text-secondary)]">Every account passes <code class="rounded bg-[var(--bg-secondary)] px-1.5 py-0.5 text-sm text-[var(--border-focus)]">Dojah</code> — NIN, BVN, passport, or driver's licence — and phone numbers pass OTP. The platform does not have an anonymous side. The person on the other end of the gig has a name a regulator could read.</p>
+        </div>
+      </article>
+      <article class="grain-card grid gap-6 rounded-3xl border border-[var(--border-subtle)] bg-white p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+        <span class="step-num text-4xl font-bold text-[var(--accent-secondary)]">III</span>
+        <div>
+          <h3 class="font-head text-2xl font-bold text-[var(--text-primary)]">The state machine is the contract.</h3>
+          <p class="mt-3 leading-relaxed text-[var(--text-secondary)]">A gig moves through nine states, in order, with no skips. Posted, Funded, Open, Assigned, In Progress, Completed, Confirmed, Released, Reviewed. State changes are events; events are auditable. The marketplace doesn't take anyone's word for what happened — it has the trail.</p>
+          <div class="mt-4 flex flex-wrap gap-2">
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Posted</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Funded</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Open</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Assigned</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">In Progress</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Completed</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Confirmed</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Released</span>
+            <span class="rounded-full bg-[var(--bg-primary)] px-3 py-1 text-xs font-semibold text-[var(--border-focus)]">Reviewed</span>
+          </div>
+        </div>
+      </article>
+      <article class="grain-card grid gap-6 rounded-3xl border border-[var(--border-subtle)] bg-white p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+        <span class="step-num text-4xl font-bold text-[var(--accent-secondary)]">IV</span>
+        <div>
+          <h3 class="font-head text-2xl font-bold text-[var(--text-primary)]">Disputes get a person.</h3>
+          <p class="mt-3 leading-relaxed text-[var(--text-secondary)]">If something goes wrong, an admin reviews the trail — timestamps, location pings, messages, photos — and decides. Sub-ratings cover punctuality, clarity, respect, and communication. The decision is binding; the funds move accordingly.</p>
+        </div>
+      </article>
+      <article class="grain-card grid gap-6 rounded-3xl border border-[var(--border-subtle)] bg-white p-8 sm:grid-cols-[auto_1fr] sm:p-10">
+        <span class="step-num text-4xl font-bold text-[var(--accent-secondary)]">V</span>
+        <div>
+          <h3 class="font-head text-2xl font-bold text-[var(--text-primary)]">The marketplace remembers.</h3>
+          <p class="mt-3 leading-relaxed text-[var(--text-secondary)]">Reviews are bidirectional and public. Clients rate runners; runners rate clients. Cancellation rates are visible before the next person commits. The platform does not forget a difficult counterparty — and it does not let one show up unflagged twice.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- NOT THEATRE -->
+<section class="bg-[var(--green-deep)] text-[var(--text-inverted)]">
+  <div class="mx-auto max-w-4xl px-5 py-20 text-center sm:px-8 lg:py-28">
+    <h2 class="font-display text-5xl font-bold leading-tight tracking-tight sm:text-6xl">None of this is <span class="italic text-[var(--accent-secondary)]">theatre</span>.</h2>
+    <p class="mx-auto mt-6 max-w-2xl leading-relaxed text-[var(--text-inverted)]/80">Escrow is in the contract. Verification is in the database. Reviews are in the public profile. Disputes are read by an admin with the trail in front of them. Each of these is the kind of thing a marketplace either does or doesn't — and we do.</p>
+    <p class="mt-8 text-sm text-[var(--text-inverted)]/70">If you see something off, tell us:</p>
+    <a href="mailto:disputes@runam.app" class="mt-3 inline-block rounded-full bg-[var(--accent-secondary)] px-7 py-3.5 text-base font-semibold text-[var(--green-deep)] transition hover:brightness-105">disputes@runam.app</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-[var(--green-deep)] text-[var(--text-inverted)] border-t border-white/10">
+  <div class="mx-auto max-w-6xl px-5 py-14 sm:px-8">
+    <div class="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
+      <div class="max-w-sm">
+        <a href="/" class="flex items-center gap-2.5">
+          <span class="grid h-9 w-9 place-items-center rounded-xl bg-[var(--accent-secondary)] font-display text-xl font-bold text-[var(--green-deep)]">R</span>
+          <span class="font-display text-2xl font-bold tracking-tight">Runam</span>
+        </a>
+        <p class="mt-4 text-sm leading-relaxed text-[var(--text-inverted)]/70">Everyday tasks, already funded. A two-sided marketplace for verified clients and verified runners across Nigeria.</p>
+      </div>
+      <div class="grid grid-cols-2 gap-10 sm:grid-cols-3">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--accent-secondary)]">Product</p>
+          <ul class="mt-4 space-y-2.5 text-sm text-[var(--text-inverted)]/80">
+            <li><a href="/clients" class="hover:text-white">For clients</a></li>
+            <li><a href="/runners" class="hover:text-white">For runners</a></li>
+            <li><a href="/#apps" class="hover:text-white">Two apps</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--accent-secondary)]">Trust</p>
+          <ul class="mt-4 space-y-2.5 text-sm text-[var(--text-inverted)]/80">
+            <li><a href="/trust" class="hover:text-white">Trust &amp; safety</a></li>
+            <li><a href="/pricing" class="hover:text-white">Pricing</a></li>
+            <li><a href="/trust" class="hover:text-white">Dispute policy</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-widest text-[var(--accent-secondary)]">Get started</p>
+          <ul class="mt-4 space-y-2.5 text-sm text-[var(--text-inverted)]/80">
+            <li><a href="/#waitlist" class="hover:text-white">Join waitlist</a></li>
+            <li><a href="/#apps" class="hover:text-white">Two apps</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="mt-12 flex flex-col gap-2 border-t border-white/10 pt-6 text-xs text-[var(--text-inverted)]/60 sm:flex-row sm:items-center sm:justify-between">
+      <p>© 2026 Runam. All rights reserved.</p>
+      <p>Set in Barlow Condensed &amp; Manrope.</p>
+    </div>
+  </div>
+</footer>
+
+
+</body></html>
