@@ -32,3 +32,4 @@ body {
   background: var(--accent-secondary); transition: width .25s ease;
 }
 .link-underline:hover::after { width: 100%; }
+.link-underline.is-active::after { width: 100%; }
