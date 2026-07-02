@@ -1,0 +1,34 @@
+:root {
+  --bg-primary: #eef7f2;
+  --bg-secondary: #e5f0ec;
+  --bg-tertiary: #dce9e3;
+  --bg-inverted: #0b102b;
+  --text-primary: #0b1a14;
+  --text-secondary: #315244;
+  --text-muted: #5a7270;
+  --text-inverted: #f0f5f2;
+  --accent-primary: #3ab795;
+  --accent-secondary: #d6a12b;
+  --border-primary: #b3d4ca;
+  --border-subtle: #d9e8e0;
+  --border-focus: #1f6d52;
+  --green-deep: #12362a;
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Manrope', system-ui, sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+}
+.font-display { font-family: 'Barlow Condensed', 'Barlow', sans-serif; }
+.font-head { font-family: 'Barlow', system-ui, sans-serif; }
+.grain-card { box-shadow: 0 1px 2px rgba(11,26,20,.04), 0 12px 32px -12px rgba(11,26,20,.12); }
+.step-num { font-family: 'Barlow Condensed', sans-serif; font-variant-numeric: tabular-nums; }
+::selection { background: var(--accent-secondary); color: #12362a; }
+.link-underline { position: relative; }
+.link-underline::after {
+  content: ""; position: absolute; left: 0; bottom: -2px; height: 2px; width: 0;
+  background: var(--accent-secondary); transition: width .25s ease;
+}
+.link-underline:hover::after { width: 100%; }
